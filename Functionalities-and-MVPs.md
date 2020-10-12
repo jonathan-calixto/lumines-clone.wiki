@@ -18,3 +18,9 @@
 3. Add the ability for the player to move the game piece as desired (left, right, rotate) - Day 3
 
 4. Add a Sweeper that will delete completed pieces from the board and add to the player's score - Day 4
+
+### Bonuses
+
+1. Adjust the speed of the sweeper based on the speed and rhythm of the music
+
+2. Add animated backgrounds and pieces that change with the music (themes)
